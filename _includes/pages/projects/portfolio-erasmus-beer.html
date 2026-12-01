@@ -1,0 +1,109 @@
+<!-- Titel aanpassen naar titel van artwork -->
+<!-- Deze liquid tag word gebruikt in het stukje html van social share -->
+{% assign title = "ERASMUS BEER" | url_param_escape %}
+{% assign share_url = site.url | append: page.url | url_encode %}
+
+<main>
+
+    <div class="row-artwork">
+        <div class="flex-container">
+            <div class="flex-item">
+                <div class="flex-item-left">
+
+                    <iframe class="iframe-artwork" src="https://player.vimeo.com/video/1251606815" frameborder="0"
+                        allow="autoplay; fullscreen; picture-in-picture" webkitallowfullscreen mozallowfullscreen
+                        allowfullscreen></iframe>
+
+                    <small style="padding-left: 5px"><br>Artwork of the month - video (1 min).</small>
+                </div>
+            </div>
+
+            <div class="flex-item">
+                <div class="flex-item-item">
+
+                    <h2>ERASMUS BEER</h2>
+
+                    <small>
+                        <table class="table">
+                            <tr>
+                                <th><em>Year</em></th>
+                                <td>2026</td>
+                            </tr>
+                            <tr>
+                                <th><em>Size</em></th>
+                                <td>33 cl bottle</td>
+                            </tr>
+                            <tr>
+                                <th><em>Materials</em></th>
+                                <td>Barley malt, wheat malt, European hops, water, coriander seed, orange peel, yeast</td>
+                            </tr>
+                            <tr>
+                                <th><em>Edition</em></th>
+                                <td>Limited batch<br>In collaboration with <a href="https://berebrouwers.be" target="_blank">Bère Brouwers</a></td>
+                            </tr>
+                            <tr>
+                                <th><em>For Sale</em></th>
+                                <td>Yes, <a href="{{site.url}}/erasmus-beer-order/">click here to order</a></td>
+                            </tr>
+                            <tr>
+                                <th><em>Share</em></th>
+                                <td>
+
+                                    {% include social-share.html %}
+
+                                </td>
+                            </tr>
+
+                        </table>
+                    </small>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <p>Erasmus of Rotterdam was <strong>one of the great intellectuals of the Renaissance</strong>: a humanist who published the first printed Greek New Testament with a new Latin translation, corresponded with scholars, princes and popes across Europe, and shaped how a whole continent thought about learning, tolerance and reform.</p>
+
+    <p>In his letters, however, he is far less lofty. There he complains about inns, cold rooms, bad food and a body that did not always cooperate, <strong>above all a sensitive stomach</strong>. In his day beer was not a luxury but a daily drink, often safer than water. With the right herbs it was even thought to ease stomach complaints. That effect came from the natural yeast, from herbs, and from new fruits and spices that reached Europe via the Arab world and were still seen as exotic.</p>
+
+    <p>For our solo <a href="https://www.erasmushouse.museum/en/06-11-07-3-tentoonstelling-go-away-sorrow-of-the-world/" target="_blank">‘Go Away Sorrow of the World’</a> at the Erasmushuis in Anderlecht, we travelled to <a href="https://berebrouwers.be" target="_blank">Bère Brouwers</a> in Gistel. There <strong>we brewed a beer with that history as our compass</strong>. We started from a medieval recipe and added coriander seed and orange peel, flavours that were then considered strange and precious, but also good for digestion. The result is a beer that not only tastes a bit like the past, but also keeps the curiosity of Erasmus' time alive.</p>
+
+    <p>It fits the exhibition. Our mantra, <strong>‘Go Away Sorrow of the World’</strong>, is a gesture we have carried with us for years, from squares and metro stations to, now, an ancient house full of books. It is a wish, a ritual, a small intervention against heaviness. With ‘The Praise of Folly’, Erasmus himself wrote a book in which humour is a medicine for those who look at the world too seriously.</p>
+
+    <p>A beer is that same medicine in a more practical form: you drink it together, <strong>you raise a glass, you make a wish</strong>. In the exhibition it stands alongside the works as something to use, not just to look at. For the Artwork of the Month we are now sending it out into the world as a one-minute video, just as we once sent a little suitcase and a sign out into the world.</p>
+
+    <p>Cheers, then. To a sensitive stomach, to curiosity, and to a sorrow that stays outside for today. <strong>The beer is available at the exhibition and is also our Christmas gift this year.</strong></p>
+
+    <p>Want to surprise your friends and family with a truly unique beer?<br><strong><a href="{{site.url}}/erasmus-beer-order/">Click here to order now: 3 + 1 free!</a></strong></p>
+
+    <p style="border: 1px solid #d4d4d4; padding: 12px 16px;"><small><strong>Exhibition:</strong> <a href="https://www.erasmushouse.museum/en/06-11-07-3-tentoonstelling-go-away-sorrow-of-the-world/" target="_blank">‘Go Away Sorrow of the World’</a>, 6 November 2026 to 7 March 2027. Erasmushuis, Formanoirstraat 31, 1070 Anderlecht. Open Tuesday to Sunday, 10 am to 6 pm.</small></p>
+
+
+    <br><br><br>
+
+    <span class="expander">
+
+        <div class="expander-content">
+
+            <div class="expander-content-main">
+
+                <div class="container-photos">
+
+                    <div class="row-photos">
+                        <div class="photo portfolio-erasmusbeer_1"></div>
+                        <div class="photo portfolio-erasmusbeer_2"></div>
+                        <div class="photo portfolio-erasmusbeer_3"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </span>
+
+    <p style="text-align: center">- - - - - - - - - -</p>
+
+    {% include pages/artworks-organized.html %}
+
+</main>
